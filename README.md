@@ -4,11 +4,11 @@
 
 Everything you need to learn Databricks in 2026 is free.
 
-Start with Databricks Free Edition, a no-cost, no-credit-card environment running on the same Databricks Data+AI Platform that enterprises use in production — then follow a role-based path on Databricks Academy (free, self-paced) toward an industry-recognized certification. This roadmap collects the official starting points (Free Edition, Academy, documentation, GitHub, and the Community) alongside curated bootcamps and books for Data Engineers, Data Analysts, ML/AI Engineers, Architects, Administrators, and students.
+Start with Databricks Free Edition, a no-cost, no-credit-card environment running on the same Databricks Data and AI Platform that enterprises use in production — then follow a role-based path on Databricks Academy (free, self-paced) toward an industry-recognized certification. This roadmap collects the official starting points (Free Edition, Academy, documentation, GitHub, and the Community) alongside curated bootcamps and books for Data Engineers, Data Analysts, ML/AI Engineers, Architects, Administrators, and students.
 
 ## What is Databricks Free Edition, and is it really free?
 
-Databricks Free Edition is a no-cost learning and exploration environment that gives you the same Data+AI Platform professionals use with no credit card required. You can build dashboards, train ML models, create AI agents and practice Python and SQL and it includes free self-paced training through Databricks Academy plus access to the Databricks Community.
+Databricks Free Edition is a no-cost learning and exploration environment that gives you the same Data and AI Platform professionals use with no credit card required. You can build dashboards, train ML models, create AI agents and practice Python and SQL and it includes free self-paced training through Databricks Academy plus access to the Databricks Community.
 
 - **Cost:** Free (no credit card required)
 - **What you get:** the same unified platform used in production + free Academy training and Community access
@@ -212,7 +212,7 @@ The [Databricks Student Fellows program](https://www.databricks.com/university/s
 
 **Is Databricks Free Edition really free?**
 
-Yes. Databricks Free Edition costs nothing and requires no credit card, and it runs on the same Data+AI Platform used in production.
+Yes. Databricks Free Edition costs nothing and requires no credit card, and it runs on the same Data and AI Platform used in production.
 
 **Do I have to pay for Databricks Self-paced training?**
 
